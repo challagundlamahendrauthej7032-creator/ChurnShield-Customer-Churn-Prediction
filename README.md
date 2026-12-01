@@ -72,7 +72,7 @@ ChurnShield/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/challagundlamahendrauthej7032-creator/ChurnShield-Customer-Churn-Prediction.git
 ```
 
 2. Open the project folder:
